@@ -6,6 +6,19 @@ The library underneath is [pychainlib](https://pypi.org/project/pychainlib/).
 
 **Requirements:** Python 3.11, 3.12, or 3.13. Python 3.14 is not supported yet: `coincurve` has no ready-made build for it.
 
+## Check out our [website](https://pychainwallet.com)
+there you can download .exe, .deb, .dmg files.
+
+## Screenshots
+
+Main menu
+
+<img src="screenshots/console.png" alt="tokens screen" width="560">
+
+ETH info
+
+<img src="screenshots/console-2.png" alt="eth screen" width="560">
+
 ## Install from PyPI
 
 The data file stays in `~/pyChainWallet`, so the current directory does not matter.
