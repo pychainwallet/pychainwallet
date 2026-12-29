@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pychainwallet"
+version = "0.0.1"
+description = "Console HD wallet for Bitcoin, Ethereum, USDT, and TRON."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11,<3.14"
+keywords = [
+    "bitcoin",
+    "ethereum",
+    "usdt",
+    "tron",
+    "wallet",
+    "hd-wallet",
+    "mnemonic",
+    "cryptocurrency",
+    "crypto",
+    "blockchain",
+    "console",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Security :: Cryptography",
+]
+dependencies = [
+    "pychainlib>=0.0.1,<0.1",
+    "textual>=8.2.8,<9",
+    "rich>=15,<16",
+]
+
+[project.urls]
+Homepage = "https://pychainwallet.com"
+Repository = "https://github.com/pychainwallet/pychainwallet"
+
+[project.scripts]
+pychainwallet = "pychainwallet.app:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pychainwallet*"]
+
+[tool.setuptools.package-data]
+pychainwallet = ["ui/style/*.tcss"]
